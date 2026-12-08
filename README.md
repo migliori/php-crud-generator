@@ -116,7 +116,7 @@ Beyond these, it serves as a robust solution for any project requiring a reliabl
 - 📖 [Documentation](https://www.phpcrudgenerator.com/documentation)
 - 🧪 [Live Demo](https://www.phpcrudgenerator.com/crud-generator-demo)
 - ❓ [Help Center / FAQ](https://www.phpcrudgenerator.com/help-center)
-- 🌍 *Multilingual: English, French, German, Italian, Czech, Spanish*
+- 🌍 *Admin panel in 8 languages: English, French, German, Spanish, Italian, Portuguese (Brazil), Czech, Danish*
 
 > 🔐 PHP CRUD Generator is a closed-source commercial product, distributed under a proprietary license (see [LICENSE](LICENSE)). It is licensed per project with a one-time payment and includes lifetime updates and support.
 
