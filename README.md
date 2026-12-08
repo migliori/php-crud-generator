@@ -8,7 +8,7 @@
 [![Website](https://img.shields.io/badge/Website-phpcrudgenerator.com-blue)](https://www.phpcrudgenerator.com)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_it_online-orange)](https://www.phpcrudgenerator.com/crud-generator-demo)
 
-**PHP CRUD Generator** is a self-hosted PHP application that instantly creates a full-featured **Bootstrap admin panel** from any MySQL database. Designed for developers, freelancers, agencies, and technical teams, it eliminates the need to code repetitive CRUD logic by hand.
+**PHP CRUD Generator** is a self-hosted PHP application that creates a full-featured **Bootstrap 5 admin panel** from your existing MySQL, MariaDB, PostgreSQL, Oracle or Firebird database. Designed for developers, freelancers, agencies, and technical teams, it eliminates the need to code repetitive CRUD logic by hand.
 
 With a few clicks, you can generate a complete backend interface to manage your database records — including search, filtering, editing, exporting, and role-based access control.
 
@@ -28,7 +28,7 @@ A visual interface where you:
 - Connect to your database
 - Select the tables you want to manage
 - Configure fields, relationships, form inputs, and access controls
-- Click to generate ready-to-use admin pages — no coding required
+- Click to generate ready-to-use admin pages — zero boilerplate PHP
 
 ### 📋 2. The Generated Admin Panel
 
@@ -59,7 +59,7 @@ Whether you're building a CMS, an inventory manager, or a custom business applic
 
 ## ✅ Key Features
 
-- ⚡ **Instant Admin Panels** — From database to backend in minutes  
+- ⚡ **Schema-aware engine** — Foreign keys, pivot tables and self-joins detected automatically  
 - 🧠 **Smart Analysis** — Detects table structure, foreign keys, and field types  
 - 🧩 **Modular Output** — Clean, MVC-style code for easy customization  
 - 📱 **Responsive UI** — Mobile-friendly interface built with Bootstrap 4/5  
@@ -122,7 +122,7 @@ Beyond these, it serves as a robust solution for any project requiring a reliabl
 
 ---
 
-Give your projects a **professional admin interface** in just a few minutes — without repetitive coding.
+Give your projects a **professional admin interface** — skip the boilerplate, own the code.
 
 👉 [Get Started with PHP CRUD Generator](https://www.phpcrudgenerator.com)
 
