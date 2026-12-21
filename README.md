@@ -2,7 +2,7 @@
 
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)
 ![Databases](https://img.shields.io/badge/DB-MySQL%20%7C%20MariaDB%20%7C%20PostgreSQL%20%7C%20Oracle%20%7C%20Firebird-4479A1?logo=mysql&logoColor=white)
-![UI](https://img.shields.io/badge/UI-Bootstrap%204%2F5-7952B3?logo=bootstrap&logoColor=white)
+![UI](https://img.shields.io/badge/UI-Bootstrap%205-7952B3?logo=bootstrap&logoColor=white)
 ![Self-Hosted](https://img.shields.io/badge/Self--Hosted-100%25-success)
 ![License](https://img.shields.io/badge/License-Proprietary-red)
 [![Website](https://img.shields.io/badge/Website-phpcrudgenerator.com-blue)](https://www.phpcrudgenerator.com)
@@ -70,14 +70,14 @@ Whether you're building a CMS, an inventory manager, or a custom business applic
 - ⚡ **Schema-aware engine** — Foreign keys, pivot tables and self-joins detected automatically  
 - 🧠 **Smart Analysis** — Detects table structure, foreign keys, and field types  
 - 🧩 **Modular Output** — Clean, MVC-style code for easy customization  
-- 📱 **Responsive UI** — Mobile-friendly interface built with Bootstrap 4/5  
+- 📱 **Responsive UI** — Mobile-friendly interface built with Bootstrap 5  
 - 🔐 **User Auth & Roles** — Granular permissions per user and per table  
 - 🔍 **Advanced Tables** — Inline editing, sorting, filters, exports (CSV, PDF, XLS)  
 - 🈯 **Multilingual Interface** — Easily translatable with included language files  
 - 🔄 **Regeneration-Safe** — Keeps your customizations with automatic backups  
 - ⚙️ **Extensible** — Works standalone or integrates with Laravel and other PHP frameworks  
 - 💾 **Self-Hosted** — 100% on your server, no external dependencies  
-- 💳 **One-Time Purchase** — No monthly fees, lifetime updates, unlimited usage on one domain  
+- 💳 **One-Time Purchase** — No monthly fees, lifetime updates, one license per project  
 
 ---
 
