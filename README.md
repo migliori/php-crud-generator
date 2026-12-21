@@ -18,6 +18,14 @@ With a few clicks, you can generate a complete backend interface to manage your 
 
 ---
 
+## ▶️ Watch the tutorial (8 min)
+
+[![PHP Admin Panel Tutorial: CRUD for your MySQL database with PHP CRUD Generator](https://www.phpcrudgenerator.com/assets/images/video/zXD6XLSZ7KI.jpg)](https://www.youtube.com/watch?v=zXD6XLSZ7KI)
+
+Build a CRUD admin panel from a MySQL database, step by step. Audio and subtitles in 8 languages.
+
+---
+
 ## 🚀 What Is It?
 
 PHP CRUD Generator is a complete **database management solution** that includes:
